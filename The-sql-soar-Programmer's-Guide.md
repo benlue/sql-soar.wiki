@@ -56,3 +56,5 @@ The key is the column name of a table and its value specifies what operator will
     {age: {op: '>', value: 18}}
 
 you are to query a table by asking the 'age' column to be greater than 18.
+
+**to be continued...**
